@@ -11,3 +11,12 @@ On cracks with lighter sections (00005, 00010), higher thresholds fragmented the
 
 ## Conclusion
 No single threshold pair worked for all images. Canny cannot tell cracks from other surface features, which motivates a trained CNN.
+
+## Week 2: Baseline CNN
+
+Baseline CNN (3 conv layers, 128x128 input, 5 epochs) reached 99.39% validation accuracy on the METU dataset, compared with Canny, which could not distinguish cracks from surface features.
+
+- Train/validation split: 80/20
+- Optimizer: Adam, loss: binary cross-entropy
+- Training time: about 20 to 35 seconds per epoch on a T4 GPU
+- Note: this dataset is clean and uniform, so real-world photos will be a harder test.
